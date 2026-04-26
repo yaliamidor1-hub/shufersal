@@ -1,0 +1,13 @@
+{
+  "fixes": [
+    {
+      "issue_type": "POOR_MATCH",
+      "root_cause": "The getProductName function is returning price strings like 'ב- 15.90 ₪' instead of the actual product name. Previous fixes tried filtering lines containing ₪ or starting with 'ב-', but the issue persists. The root cause may be that the price line appears BEFORE the product name in the tile's innerText, and the filter conditions are not matching correctly due to the space in 'ב- ' (with space after dash). The regex or string check may not be catching this pattern.",
+      "fix_description": "Completely rewrite getProductName using a different strategy: instead of filtering bad lines, collect ALL lines and pick the one that looks most like a product name - specifically the longest line that contains Hebrew characters and does NOT contain ₪ symbol and does NOT match price patterns. Use a scoring approach to pick the best candidate.",
+      "file": "bots/bot2_ordering.js",
+      "code_change": "async function getProductName(tile) {\n  return await tile.evaluate(el => {\n    const allText = el.innerText || '';\n    const lines = allText.split('\\n').map(l => l.trim()).filter(l => l.length > 1);\n    const hebrewRegex = /[\\u0590-\\u05FF]/;\n    const badPatterns = [\n      /₪/,\n      /^\\d+[.,]?\\d*\\s*$/,\n      /^[\\d.,₪%+\\-*\\s]+$/,\n      /^\\d+\\s*(גרם|מל|ק\"ג|יחידות|יח'|ליטר|ק״ג)/i,\n      /^מחיר/,\n      /^כ-/,\n      /^תוסיפו/,\n      /^ב-/,\n      /^ב /\n    ];\n    const candidates = lines.filter(line => {\n      if (!hebrewRegex.test(line)) return false;\n      for (const pat of badPatterns) {\n        if (pat.test(line)) return false;\n      }\n      return true;\n    });\n    if (candidates.length === 0) return lines[0] || '';\n    // Return the longest candidate as it's most likely the product name\n    return candidates.reduce((a, b) => a.length >= b.length ? a : b);\n  });\n}"
+    }
+  ],
+  "ready_for_rerun": true,
+  "attempt_number": 3
+}

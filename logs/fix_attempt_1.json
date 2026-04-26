@@ -1,0 +1,13 @@
+{
+  "fixes": [
+    {
+      "issue_type": "POOR_MATCH",
+      "root_cause": "The getName function uses a filter that excludes lines starting with 'כ-' (כמות prefix), but the product name 'כמותמלפפון בחומץ בינוני10-12' suggests the filter isn't working correctly - the line doesn't start with 'כ-' with a space. Also, for 'גבינה צהובה', a price string 'ב- 15.90 ₪' is being returned, meaning the getName function is returning the wrong line. The issue is that the innerText parsing filters aren't strict enough - price-related lines like 'ב- 15.90 ₪' and concatenated strings like 'כמותמלפפון' are slipping through.",
+      "fix_description": "Improve the getName function to better filter out price lines (containing ₪ symbol), lines starting with 'ב-', and lines that appear to be concatenations without spaces (like 'כמותמלפפון'). Also add a minimum length check and filter for lines that are mostly numbers/prices.",
+      "file": "bots/bot2_ordering.js",
+      "code_change": "// Replace the getName/getProductName helper function with this improved version:\nfunction getProductName(tile) {\n  return tile.evaluate(el => {\n    const allText = el.innerText || '';\n    const lines = allText.split('\\n').map(l => l.trim()).filter(l => l.length > 1);\n    for (const line of lines) {\n      // Skip lines with price symbol\n      if (line.includes('₪')) continue;\n      // Skip pure numbers/units\n      if (/^[\\d\\s.,₪%+\\-*]+$/.test(line)) continue;\n      if (/^\\d+\\s*(גרם|מל|ק\"ג|יחידות|יח'|ליטר|ק״ג)$/i.test(line)) continue;\n      // Skip lines starting with price/promo prefixes\n      if (/^מחיר/.test(line)) continue;\n      if (/^כ-/.test(line)) continue;\n      if (/^ב-/.test(line)) continue;\n      if (/^תוסיפו/.test(line)) continue;\n      // Skip lines that look like 'כמות' concatenated (no space after Hebrew word boundary issues)\n      if (/^כמות/.test(line)) continue;\n      // Skip lines that are just quantity indicators\n      if (/^\\d+-\\d+$/.test(line)) continue;\n      // Must contain at least one Hebrew letter\n      if (!/[\\u05D0-\\u05EA]/.test(line)) continue;\n      // Skip very short lines\n      if (line.length < 2) continue;\n      return line;\n    }\n    // Fallback: return first line with Hebrew letters\n    for (const line of lines) {\n      if (/[\\u05D0-\\u05EA]/.test(line) && !line.includes('₪') && !/^כמות/.test(line) && !/^ב-/.test(line)) {\n        return line;\n      }\n    }\n    return lines[0] || '';\n  });\n}"
+    }
+  ],
+  "ready_for_rerun": true,
+  "attempt_number": 1
+}

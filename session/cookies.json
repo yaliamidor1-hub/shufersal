@@ -1,0 +1,680 @@
+[
+  {
+    "name": "taboola_session_id",
+    "value": "v2_73bbc69750f868bbf24f6d65667760c4_7a23544c-ec41-46ad-9100-29527b7ae269-tuct10e4e82e_1777185499_1777185581_CNawjgYQs-hnGMrPj8TcMyAIKAMwZjiI6wpAsJAQSM7S2ANQ____________AVgAYABotKXIgvKM_dbCAXABgAEAiAEA",
+    "domain": ".taboola.com",
+    "path": "/zenithdigital-shufersalonline-sc/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "f5avraaaaaaaaaaaaaaaa_session_",
+    "value": "BDGCNOLJDCBKGCLJNJPKPLLKAHFALDHDLOKJEMIFHCCPOECHOIHIIDIBHNMOCMOFKIGDGPCJACJOBLMIDHAAGKGGJLJLOFPLNLKCHDHOFJNDOPALHIFAMOBDLNCOJAMK",
+    "domain": "www.shufersal.co.il",
+    "path": "/LandingPages/imc/scripts",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "taboola_session_id",
+    "value": "v2_c238253c004e96fed4c897e265969e18_7a23544c-ec41-46ad-9100-29527b7ae269-tuct10e4e82e_1777185498_1777185581_CNawjgYQkbdQGMrPj8TcMyAIKAMwZjiI6wpAsJAQSM7S2ANQ____________AVgAYABotKXIgvKM_dbCAXABgAEAiAEA",
+    "domain": ".taboola.com",
+    "path": "/yoyo-shufersal-video/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "f5avraaaaaaaaaaaaaaaa_session_",
+    "value": "IMEAOLLPFKDJLIBALHBPHJJGGFHNABOIBKMNLNBGKDFGJOHBNEGDEDLEJBEDOPFOIEBDPLFFECDJLLMIFBIANEAEJLPNJENAJNOEKAKEDAKMOBFNEJJJNFNHGCKEBAGK",
+    "domain": "www.shufersal.co.il",
+    "path": "/dynamicyieldapiproxy",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "miglog-cart",
+    "value": "36c5ae6d-d69d-4ef8-a45f-bc9fade6b8cd",
+    "domain": "www.shufersal.co.il",
+    "path": "/online",
+    "expires": 1808569904.300847,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "miglogstorefrontRememberMe",
+    "value": "eWFsaWFtaWRvcjFAZ21haWwuY29tOjE4MDg1Njk5NTcxMjY6NmZlOWFiMmM1OGVkZmY0M2I2ZjM3NTNkOGQyZGUxMDE",
+    "domain": "www.shufersal.co.il",
+    "path": "/online",
+    "expires": 1808569957.281181,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "JSESSIONID",
+    "value": "BC42AC533EBCA570BA556A515A03DE05",
+    "domain": "www.shufersal.co.il",
+    "path": "/online",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "XSRF-TOKEN",
+    "value": "1adcbfac-08c4-4896-b094-29173657ef86",
+    "domain": "www.shufersal.co.il",
+    "path": "/online",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "TS0182e4cc",
+    "value": "0135176ca743967ecad83310a30905d4c9e12dcd5f3214c154d24f04518db0cff9a5f0d01adda28a7a3dc436a680886c4374716836dc8f770b669e8cc31458d5a424aed900d755b48763d91089e943ae3b5b0da13c8aa6ec8bbaa31e7190259ad203297e4d70f1439f0ff77a37696e679ef8304d49",
+    "domain": "www.shufersal.co.il",
+    "path": "/online",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_dyid",
+    "value": "-7984881171183213907",
+    "domain": ".shufersal.co.il",
+    "path": "/",
+    "expires": 1779777580,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ttp",
+    "value": "3Cnuxh64DbCG3zwW71wruUiU4GK",
+    "domain": ".tiktok.com",
+    "path": "/",
+    "expires": 1810881581.070634,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_fbp",
+    "value": "fb.2.1777033902714.93889106543545252",
+    "domain": ".shufersal.co.il",
+    "path": "/",
+    "expires": 1784961583,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_tt_enable_cookie",
+    "value": "1",
+    "domain": ".shufersal.co.il",
+    "path": "/",
+    "expires": 1810881583,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ttp",
+    "value": "01KPZQJYSDRGMYN903RGCSQZS6_.tt.2",
+    "domain": ".shufersal.co.il",
+    "path": "/",
+    "expires": 1810881583,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "t_gid",
+    "value": "7a23544c-ec41-46ad-9100-29527b7ae269-tuct10e4e82e",
+    "domain": ".taboola.com",
+    "path": "/",
+    "expires": 1808721581.160442,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "t_pt_gid",
+    "value": "7a23544c-ec41-46ad-9100-29527b7ae269-tuct10e4e82e",
+    "domain": ".taboola.com",
+    "path": "/",
+    "expires": 1808721581.160642,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://shufersal.co.il",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "_hjSessionUser_2800675",
+    "value": "eyJpZCI6IjA1ZThkYTI1LTI0ZDUtNWQ4Ny1hZTJkLTYxNWY2YjA4MzAzZSIsImNyZWF0ZWQiOjE3NzcwMzM5MDMwNDcsImV4aXN0aW5nIjp0cnVlfQ==",
+    "domain": ".shufersal.co.il",
+    "path": "/",
+    "expires": 1808721581,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "li_sugr",
+    "value": "d9f3290f-716d-4ab4-96da-e828ba6b7ba4",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1784961581.151079,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "bcookie",
+    "value": "\"v=2&cc1c5d17-45c5-44f8-896d-fc58d753b42c\"",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1808721582.15117,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "bscookie",
+    "value": "\"v=1&2026042412314401a3e4ca-0a5a-4649-8a96-a4ffed93a74fAQEfV43abrtQz5CcdC7BP0bydWfp9qGb\"",
+    "domain": ".www.linkedin.com",
+    "path": "/",
+    "expires": 1808569904.380384,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "g",
+    "value": "t1viE5JwEMxWlvvJzGVJ_1777033906040",
+    "domain": ".creativecdn.com",
+    "path": "/",
+    "expires": 1808569906.153088,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "c",
+    "value": "t1viE5JwEMxWlvvJzGVJ_lNeDPNjEYVbaGl9ZRTgj_1777033906040",
+    "domain": ".creativecdn.com",
+    "path": "/",
+    "expires": 1808569906.153219,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://shufersal.co.il",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "ts",
+    "value": "1777033906",
+    "domain": ".creativecdn.com",
+    "path": "/",
+    "expires": 1808569906.153435,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://shufersal.co.il",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "com.silverpop.iMAWebCookie",
+    "value": "6e102c9a-bb82-328e-3662-d97babca640d",
+    "domain": ".shufersal.co.il",
+    "path": "/",
+    "expires": 1811745567.211206,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "XANDR_PANID",
+    "value": "kYSF31yt_S2TGRS99EgbsH4teBqw8boI26FKE-5qj0dZbsjAhd-T0mj0GptsepvbJatW98yrp90LTTwpFTmNsTn2AlYCgI5e_0235JTq5oM.",
+    "domain": ".adnxs.com",
+    "path": "/",
+    "expires": 1784809906.836015,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://shufersal.co.il",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "uuid2",
+    "value": "4792738154534344899",
+    "domain": ".adnxs.com",
+    "path": "/",
+    "expires": 1784809906.836201,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "anj",
+    "value": "dTM7k!M4/rD>6NRF']wIg2ImKqm6KM!@wnfH1YbZRGH!W=AqXTk1aC#X_]*K6Cr#jaCMd=][kQXdIAr?5dw>yj^y'X7!>t?25KZNAGFZ-`LL6l*bpRz*qF1`*b^Uz-Bsm[",
+    "domain": ".adnxs.com",
+    "path": "/",
+    "expires": 1784809906.836165,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_gcl_au",
+    "value": "1.1.682361651.1777033902.1177633676.1777033954.1777033957",
+    "domain": ".shufersal.co.il",
+    "path": "/",
+    "expires": 1784809902,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "acceleratorSecureGUID",
+    "value": "3ce267cfc1bb1ca7778548b451159803485c5e0b",
+    "domain": "www.shufersal.co.il",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "YSC",
+    "value": "3ykV_igX9-I",
+    "domain": ".youtube.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://shufersal.co.il",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "VISITOR_INFO1_LIVE",
+    "value": "DisVR6rhWks",
+    "domain": ".youtube.com",
+    "path": "/",
+    "expires": 1792585966.206524,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://shufersal.co.il",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "VISITOR_PRIVACY_METADATA",
+    "value": "CgJJTBIEGgAgYw%3D%3D",
+    "domain": ".youtube.com",
+    "path": "/",
+    "expires": 1792585966.206568,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://shufersal.co.il",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "udmts",
+    "value": "1777033959.0",
+    "domain": ".udmserve.net",
+    "path": "/",
+    "expires": 1808569960.101523,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "dt",
+    "value": "8AB0B985-4C84-313E-9D57-E7E7CAB5704D",
+    "domain": ".udmserve.net",
+    "path": "/",
+    "expires": 1808569960.101614,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "rtbh",
+    "value": "re-1PS0z4pCXeGsqylfxYaX7jtMYh1EBz_KPUuvYaHs",
+    "domain": ".udmserve.net",
+    "path": "/",
+    "expires": 1784809960.10166,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__Secure-YNID",
+    "value": "17.YT=M_h2gYYqMNyWxIP_gEYbFNW2VLddX2zyQzXDYxmfci7P9vDcWyGulzP8VGWdHmaX7czLzFA76WWWE1pMwCqWvwSn0hWGMujbBU-7_Qu05NR_ufpBxoOfx3YGJMizzKDD_XQ9roGFRUtUnCYgjM1pnvBwO6XpZofnwSaTuOY8hv2geTt-boGcQUREB0Z_TKBUwc05HUxTZq3up8nCc4Bw-h7PIb6l1dnUvoET5p6J2wnGCv0oiDyT30Ea-MtIjuNRuyOlCvDiX7SubuKWJO8i8YGop3MDQrvoWcSOh_rZwIdT1Vs5JfvQPvIO1YVmmLK4rV7koOvOaR_tzvSi2HtIlg",
+    "domain": ".youtube.com",
+    "path": "/",
+    "expires": 1792585959.206456,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://shufersal.co.il",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "__Secure-ROLLOUT_TOKEN",
+    "value": "CJ__2_Povs-LYRDmtZ2vv4aUAxim-66yv4aUAw%3D%3D",
+    "domain": ".youtube.com",
+    "path": "/",
+    "expires": 1792585966.206657,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None",
+    "partitionKey": "https://shufersal.co.il",
+    "_crHasCrossSiteAncestor": true
+  },
+  {
+    "name": "ImcVisitorFlag",
+    "value": "1",
+    "domain": "www.shufersal.co.il",
+    "path": "/",
+    "expires": 1811593966.209831,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "accjwt",
+    "value": "eyJjdHkiOiJKV1QiLCJlbmMiOiJBMjU2R0NNIiwiYWxnIjoiUlNBLU9BRVAtMjU2In0.om4HgCLwFbA1XS9r0jB-NQKb5KShCo1QR3FXzNb5D1IMAQRdi1mtweyO_jVb5m6itBL2eudirkLbi_kIbcIOj2_yzFdDKvG3CYMt0uaSqbqUc3RQhCs8vrHK7UOGtZMHaisXwNUv32cqvLZl6Xq4KrADzosPg9BwU2cMAucPY9Ey_UbNZY0exPs4eRcShqzhE_Fwoz5FBi4iUHfGoRWr9fQe7X0WGyy4egyE-0CMlNvpFo1cwjRql4MOObztDTZnzoSDn5UiV7SZUY6O3psQLfxH_EGgrezLnPqSYtCQUlhYYzp9V7f1sm3Zm4oUqnDJVpDTQABAAC2KxDvoGuYmTQ.mrgK01L_VusuiDit.oBdkBnxP0TRYe0PJx-NAzrDpsdB_k12WqdilvwmMM6I9208LvZuy3Av-4sLNFXRalRKSFcDqM-xJTcJrsw6ILY8tTHheBtIZ5jBuRFsNwNfEstW2uJPcMXHc1q2bT0ZMxDZ0ngm22oOtTb2ZsDNwA5lFBti8nvi7h3dUMu_pE_Bn_qSH4siZmH7nOZuIzjIuoergAGMsbhqTnyGYL1Jwcs1OZgHWywAUbJcduOe3dkVUo_M9T2QbSAiKH4dgSOosUNRTRtybSCOhbwwWh7SPVfnAwn4YlE2aaypb3R0X1T70ntXIuOXHjZ0G2D_D-FoAGu_G5OaDFdLiBoWuJoHiEVnSaEUWD0MCaH9AYR4ocHC7k04Xcy0F0O_sFlSH-4QbNIkdTABYdCoA3D13pEIMTDs0iXjd55fM2yPOsBg2bBl6nV5JXRJZYKnzl2V0giez3Yee8OUS8lqLXDKpc869l9mMviDzkk3CqDYtBTKAs5HqZ4tKRnWaDXuzKaL_QokPrmujxzyC8F91VHzUmLl5MG9Z8w9HgiWd-HRM_O-D4-8Vs1m3U9A3Xwdmvt2QZQG_koLhBMsD4uUEF6yuPDKIUb6Ktix6GHGnr9tJ9g8EU4cQDvsocWhI23TPXYJEZ6UORhhcNQVGjMAxhXJetsHOO0uMn8MpPQECDimdnifzQEyKorxF1CEDf0Tk7u5Mzha0DoW-efMuJju5wXR1sEEC4-uLZumF7wmcPPVOSO1qYSAA8bqjgrZCriFu3cGBiEuN5EWoCgxyYH5umHloflV1dKUAw7550mKqEr8qjETRltJnXHSbTdom9cENz4kgmrI1bv9Kwphl8-GueTRI38gmn4q07_kJ_yBQjrSDok6_40DhB9rG2qWkt9Wkx1KKC3vIMfU9m9AZh5dhRJbzJRFhPmeQhZkoGV2R-7kRAy7YalV8UhhsG8tYmAIsHId6AqZBpMol6ccv0dWcsjEVTW9Mco0Ab_C6mdyXk7qNzKHd1a1KM6NFShjF6RyGyTen6290bsMFBqjw9l5HFhzbIkBoqtYntviQSCZiAk7bo8790-dVki332ROiBI0CwYy91t3In1cJZsWqb8pnf0-SVISy7g85b7nS5YgMrG6pPo6SjdmUKc2fmwrlUc25AzTSGWQW9Z5TVB6I9KLOPQudcUE-IOUkZ3iOxPhCWygLfD55RPmVCv9cKLfIzXYOP_pKp3338VzPu4DWn8cJIMjtQt6r9Z-NV0Nk7rIQ-jRBO_E7ZQ5d40RDcCLUP2qqAjVS0GsC_-oq4eIU.khe5eZixJOC5AC-Ew2LjWQ",
+    "domain": "www.shufersal.co.il",
+    "path": "/",
+    "expires": 1808720911.266739,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_dyjsession",
+    "value": "l08hsouk3wypxd6x5ok8x3wbp3doux6g",
+    "domain": ".shufersal.co.il",
+    "path": "/",
+    "expires": 1777187376.798293,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "UserMatchHistory",
+    "value": "AQKivRG4CQvmBAAAAZ3Iebl5a_TOFo_cS-yfL8gNY-KzsfOg6P8LEHHzlMsXxyxAjGElhlMQzhm9dA",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1779776913.672313,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "AnalyticsSyncHistory",
+    "value": "AQIF7iRwRnROFAAAAZ3Iebl5_6oo02TGLNYpTN1teYt14LLpdwPhHXtk5psHRb3OpVdEGaCD6atuw48XAUlHsw",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1779776913.672368,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "lidc",
+    "value": "\"b=TGST02:s=T:r=T:a=T:p=T:g=3744:u=1:x=1:i=1777184913:t=1777271313:v=2:sig=AQFm44qz7Q4TPgCNu52TO1-dU-O0Qjqk\"",
+    "domain": ".linkedin.com",
+    "path": "/",
+    "expires": 1777271313.672474,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_gid",
+    "value": "GA1.3.1078955471.1777184918",
+    "domain": ".shufersal.co.il",
+    "path": "/",
+    "expires": 1777271980,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "IDE",
+    "value": "AHWqTUkBlb3o75iYmyHbuPP8ICnOYqE_b1YqNQq5ckUHaWx2bCkYYNEFUysSUtnCHec",
+    "domain": ".doubleclick.net",
+    "path": "/",
+    "expires": 1811744917.99553,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_hjSession_2800675",
+    "value": "eyJpZCI6IjcxMGQxMDhiLTZlZWEtNDAwYi1iZTZjLTlmYWFlMjM5OWRkYiIsImMiOjE3NzcxODQ5MTg2MTYsInMiOjEsInIiOjEsInNiIjowLCJzciI6MCwic2UiOjAsImZzIjowLCJzcCI6MH0=",
+    "domain": ".shufersal.co.il",
+    "path": "/",
+    "expires": 1777186718,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "com.silverpop.iMA.session",
+    "value": "251d6894-8baa-3bc2-69ab-8702534dd223",
+    "domain": ".shufersal.co.il",
+    "path": "/",
+    "expires": 1777186771,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "miglogCartCollapsed",
+    "value": "false",
+    "domain": "www.shufersal.co.il",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "com.silverpop.iMA.page_visit",
+    "value": "-185351059:-2103592356:",
+    "domain": ".shufersal.co.il",
+    "path": "/",
+    "expires": 1777186136,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "dicbo_id",
+    "value": "%7B%22dicbo_fetch%22%3A1777185499126%7D",
+    "domain": "www.shufersal.co.il",
+    "path": "/",
+    "expires": 1777185799,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "TS01a5ae52",
+    "value": "018c1146a47cfc900a6006dbb8a22c1af264b98b0bf8b81fff1ae05cdd82248693e32bc91cc3e09186a564c4e453ea7610cb9a10bfd65434692378a586ae8f366a7dffc7da",
+    "domain": ".www.shufersal.co.il",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_gat_UA-27526974-20",
+    "value": "1",
+    "domain": ".shufersal.co.il",
+    "path": "/",
+    "expires": 1777185624,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_gat_UA-27526974-1",
+    "value": "1",
+    "domain": ".shufersal.co.il",
+    "path": "/",
+    "expires": 1777185624,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "AWSALBCORS",
+    "value": "XlzX9codwDBG2yECsMBlGDI1TKGWMT+VINt1Kut3ebudAOrLp+1BHELQTUpnGcG+67+wGj8VAQumaZ/aw3cXV9CMK+hf9lyV5cZEYQR0gzaSmU5FDYeB79Tp0AE8",
+    "domain": "www.pages06.net",
+    "path": "/",
+    "expires": 1777790371.428769,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "TSe2d96f83027",
+    "value": "08ee439653ab2000f50237f0f66e554d0ab26a7793d7a4240942e4cf48bfad0923a65d89abcc5c8d08667732661130003642459176988acaa9746a5f3dcf2b1980a1dc540220ee44d6c7a1854ceaaa92f5011417614b71bdaf831d93f3e408b9",
+    "domain": "www.shufersal.co.il",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_dy_soct",
+    "value": "1777185576!1469236.-151618'2284968.0'2405890.0'2424921.0'3080219.0!l08hsouk3wypxd6x5ok8x3wbp3doux6g~2958254.-584",
+    "domain": ".shufersal.co.il",
+    "path": "/",
+    "expires": 1808721576,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "AWSALB",
+    "value": "XzmDmYKWTeRd9+3TLarfFdqoxuI3uHlikPZc3VvNOL0/9krWxrpT2VzT7DvuW3EHcDQx3op6zAz3Xln3hHwGB9b857AnX2IHEzYGB6by9ijMcpOTn/sHqomheNgs",
+    "domain": "www.shufersal.co.il",
+    "path": "/",
+    "expires": 1777790380.497654,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "AWSALBCORS",
+    "value": "XzmDmYKWTeRd9+3TLarfFdqoxuI3uHlikPZc3VvNOL0/9krWxrpT2VzT7DvuW3EHcDQx3op6zAz3Xln3hHwGB9b857AnX2IHEzYGB6by9ijMcpOTn/sHqomheNgs",
+    "domain": "www.shufersal.co.il",
+    "path": "/",
+    "expires": 1777790380.498149,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "TS01ac0f6e",
+    "value": "0135176ca7ac9f4ad0d49f5ded3ecf300b6450a8089e41d41a3a60d2e46fb7711498fc5c586043be806af5cd25c42a0c5a8ef85c6a338e5aafed5ef41f17932939bef48469f50e64b9b0c6e75530b8f959ff72dfaf86c3f2f2a0890317942f5e7dea1e005b70e6cf21313edd09c15a337dffb9cf8bde0e58f6c43eca00e65dbb583d1bd9eb",
+    "domain": ".www.shufersal.co.il",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "TS4c4a83a5027",
+    "value": "0874a88bc8ab2000fe40d051d57f35d72835ab6eea8d117b306c512b360049244231cdd1524be97e0860700784113000064138fe6e2aea6a370c6400a1c69ac137595e4a03450d5d531b72af111b428d3d24d05a68431d0988ff3cac93dcab5c",
+    "domain": "www.shufersal.co.il",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga_JNGKGQCSJD",
+    "value": "GS2.1.s1777184916$o2$g1$t1777185580$j42$l0$h0",
+    "domain": ".shufersal.co.il",
+    "path": "/",
+    "expires": 1811745580.754236,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "_ga",
+    "value": "GA1.1.4973156.1777033902",
+    "domain": ".shufersal.co.il",
+    "path": "/",
+    "expires": 1811745580.756274,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "__rtbh.lid",
+    "value": "%7B%22eventType%22%3A%22lid%22%2C%22id%22%3A%227wxziJyzfs6rSmQxPMau%22%2C%22expiryDate%22%3A%222027-04-26T06%3A39%3A40.929Z%22%7D",
+    "domain": "www.shufersal.co.il",
+    "path": "/",
+    "expires": 1808721580,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "_ga_0MFC0GEGNX",
+    "value": "GS2.1.s1777184918$o2$g1$t1777185582$j43$l0$h0",
+    "domain": ".shufersal.co.il",
+    "path": "/",
+    "expires": 1811745582.052429,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ttcsid_D5OT54JC77U96LQ56S7G",
+    "value": "1777184913542::seu-BbrQM4PYF659hs_7.2.1777185583050.1",
+    "domain": ".shufersal.co.il",
+    "path": "/",
+    "expires": 1810881583,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ttcsid",
+    "value": "1777184913545::sKdNXWQHH2SOO_AVxP36.2.1777185583052.0::1.661418.669507::656113.33.617.791::656157.26.341",
+    "domain": ".shufersal.co.il",
+    "path": "/",
+    "expires": 1810881583,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  }
+]

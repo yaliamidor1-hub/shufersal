@@ -1,0 +1,18 @@
+Bot 2 - Ordering Bot
+
+Automates grocery ordering on shufersal.co.il using Playwright (headful mode).
+
+Workflow:
+1. Navigate to https://www.shufersal.co.il/online/he/A and wait for full load.
+2. Search for the first product from session.original_list and add it to cart.
+3. Handle the one-time address popup:
+   a. City: type "תל אביב", select first autocomplete option, click "להמשך"
+   b. Street: type "הרצל", select first autocomplete, enter house number "14",
+      wait for success message, click "להמשך"
+   c. Delivery time: close the popup with the X button, do not select a time
+4. Add all remaining products: search → select best match → click "הוספה" → set quantity.
+   On failure after 2 attempts, log as not_found and continue.
+5. Navigate to cart page, take screenshot, STOP — never click payment.
+
+Returns a JSON object with session_id, attempt number, address used,
+per-product log (requested/selected/quantity/status), screenshot path, and status.
