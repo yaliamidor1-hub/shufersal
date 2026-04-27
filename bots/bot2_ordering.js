@@ -331,7 +331,7 @@ ${options.map(o => `${o.index}: ${o.name} | מחיר: ${o.price}`).join('\n')}
 async function login(page) {
   console.log('Navigating to login page...');
   await page.goto('https://www.shufersal.co.il/online/he/login',
-    { waitUntil: 'networkidle', timeout: 30000 });
+    { waitUntil: 'domcontentloaded', timeout: 30000 });
   await page.waitForTimeout(2000);
 
   // Fill email - confirmed selector: #j_username
@@ -462,32 +462,38 @@ async function handleAddressPopup(page, address) {
 }
 
 export async function runOrdering(session, keepOpen = false) {
-  // Connect to existing Chrome via CDP
-  // User must start Chrome with: start_chrome.bat
   let browser, context, page;
-  try {
-    browser = await chromium.connectOverCDP('http://localhost:9222');
-    context = browser.contexts()[0];
-    page = context.pages()[0] || await context.newPage();
-    console.log('✅ Connected to existing Chrome');
-  } catch (e) {
-    throw new Error('Chrome not running with remote debugging. Run: start_chrome.bat');
-  }
+  browser = await chromium.launch({
+    headless: true,
+    args: [
+      '--no-sandbox',
+      '--disable-setuid-sandbox',
+      '--disable-blink-features=AutomationControlled',
+      '--disable-features=IsolateOrigins,site-per-process',
+    ],
+  });
+  context = await browser.newContext({
+    userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
+    viewport: { width: 1280, height: 800 },
+  });
+  page = await context.newPage();
+  await page.addInitScript(() => {
+    Object.defineProperty(navigator, 'webdriver', { get: () => undefined });
+  });
+  console.log('✅ Browser launched');
   page.setDefaultTimeout(30000);
 
   try {
-    // Intercept network requests to log cart adds
-    await page.route('**/cart/add**', async (route, request) => {
-      const postData = request.postData() || '';
-      console.log('🌐 Cart add request:', postData);
-      await route.continue();
+    // Intercept network requests to confirm cart adds reach the server
+    page.on('request', req => {
+      const url = req.url();
+      if (url.includes('cart') || url.includes('Cart') || url.includes('entry') || url.includes('basket')) {
+        console.log('🌐 Cart request:', req.method(), url.slice(0, 120));
+      }
     });
 
-    await page.route('**/cart/update**', async (route, request) => {
-      const postData = request.postData() || '';
-      console.log('🌐 Cart update request:', postData);
-      await route.continue();
-    });
+    // Login fresh each run (headless cloud — no saved session)
+    await login(page);
 
     // Step 2: Clear cart via side panel
     // Click cart icon to open side panel
@@ -538,7 +544,12 @@ export async function runOrdering(session, keepOpen = false) {
     await dismissDyModal(page);
 
     // Trigger address popup with a dummy search before starting product loop
-    const addressUsed = { city: 'תל אביב', street: 'הרצל', number: 10 };
+    const addrParts = (session.address?.address || '').trim().split(/\s+/);
+    const addressUsed = {
+      city: session.address?.city || 'תל אביב',
+      street: addrParts.slice(0, -1).join(' ') || 'הרצל',
+      number: addrParts[addrParts.length - 1] || '10',
+    };
     await navigateToSearch(page, 'חלב');
     await handleAddressPopup(page, addressUsed);
 
@@ -631,11 +642,23 @@ export async function runOrdering(session, keepOpen = false) {
               if (nextBest) {
                 const subTileLocator = page.locator('.tile').nth(nextBest.index);
                 await setQuantity(page, subTileLocator, product.quantity);
-                const subAdded = await subTileLocator.evaluate(el => {
-                  const btn = el.querySelector('button.js-add-to-cart.miglog-btn-add');
-                  if (btn) { btn.click(); return true; }
-                  return false;
-                });
+                await subTileLocator.scrollIntoViewIfNeeded();
+                await subTileLocator.hover();
+                await page.waitForTimeout(800);
+                const subBtn = subTileLocator.locator('button.js-add-to-cart.miglog-btn-add').first();
+                let subAdded = await subBtn.isVisible({ timeout: 2000 }).catch(() => false);
+                if (subAdded) {
+                  await subBtn.hover();
+                  await page.waitForTimeout(300);
+                  await subBtn.click({ force: true });
+                } else {
+                  subAdded = await page.evaluate((idx) => {
+                    const tile = document.querySelectorAll('.tile')[idx];
+                    const btn = tile?.querySelector('button.js-add-to-cart, button.miglog-btn-add, [data-miglog-role="add-to-cart"]');
+                    if (btn) { btn.click(); return true; }
+                    return false;
+                  }, nextBest.index);
+                }
                 console.log(`Added ${product.name} x${product.quantity} via button: ${subAdded}`);
                 await page.waitForTimeout(3000);
                 entry.product_selected = await getCardName(subTileLocator, product.name);
@@ -650,11 +673,25 @@ export async function runOrdering(session, keepOpen = false) {
             } else {
               const tileLocator = page.locator('.tile').nth(bestTile.index);
               await setQuantity(page, tileLocator, product.quantity);
-              const added = await tileLocator.evaluate(el => {
-                const btn = el.querySelector('button.js-add-to-cart.miglog-btn-add');
-                if (btn) { btn.click(); return true; }
-                return false;
-              });
+              await tileLocator.scrollIntoViewIfNeeded();
+              await tileLocator.hover();
+              await page.waitForTimeout(800);
+
+              const addBtn = tileLocator.locator('button.js-add-to-cart.miglog-btn-add').first();
+              let added = await addBtn.isVisible({ timeout: 2000 }).catch(() => false);
+              if (added) {
+                await addBtn.hover();
+                await page.waitForTimeout(300);
+                await addBtn.click({ force: true });
+              } else {
+                // JS fallback — bypass Playwright actionability checks
+                added = await page.evaluate((idx) => {
+                  const tile = document.querySelectorAll('.tile')[idx];
+                  const btn = tile?.querySelector('button.js-add-to-cart, button.miglog-btn-add, [data-miglog-role="add-to-cart"]');
+                  if (btn) { btn.click(); return true; }
+                  return false;
+                }, bestTile.index);
+              }
               console.log(`Added ${product.name} x${product.quantity} via button: ${added}`);
               await page.waitForTimeout(3000);
               await page.waitForTimeout(1500);
@@ -721,6 +758,20 @@ export async function runOrdering(session, keepOpen = false) {
             await safeScreenshot(page, `screenshots/not_found_${session.session_id}_${i}.png`);
           }
         }
+      }
+
+      if (typeof session.onProgress === 'function') {
+        const statusMap = { success: 'found', replaced: 'substituted', substituted: 'substituted', not_found: 'failed', out_of_stock: 'failed' };
+        await session.onProgress({
+          product_name: entry.product_requested,
+          status: statusMap[entry.status] || 'failed',
+          message: entry.status === 'success'
+            ? `נמצא: ${entry.product_selected}`
+            : (entry.status === 'replaced' || entry.status === 'substituted')
+              ? `הוחלף ב: ${entry.product_selected}`
+              : 'לא נמצא',
+          chosen_name: (entry.status === 'replaced' || entry.status === 'substituted') ? entry.product_selected : undefined,
+        });
       }
 
       productsLog.push(entry);
